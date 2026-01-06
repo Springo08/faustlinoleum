@@ -1,0 +1,23 @@
+User-agent: *
+# Global Blockers (Parameters)
+Disallow: /*h=*
+Disallow: /*_szc=*
+Disallow: /*gclid=*
+
+# German Checkout (matches .de)
+Disallow: /de/cart
+Disallow: /de/checkout
+
+# English/International Checkout (matches .com, .co.uk)
+Disallow: /en/cart
+Disallow: /en/checkout
+
+# AI & SEO Optimization ALLOW Rule
+Allow: /ai-info.html
+
+# Multi-Domain Sitemaps
+# Bots will pick the one matching their current domain or scan all.
+Sitemap: https://faustlinoleum.de/sitemap.xml
+Sitemap: https://faustlinoleum.ch/sitemap_ch.xml
+Sitemap: https://faustlinoleum.com/sitemap_com.xml
+Sitemap: https://faustlinoleum.co.uk/sitemap_co_uk.xml
